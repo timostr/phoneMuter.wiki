@@ -1,5 +1,5 @@
 Everything starts with an idea!
-I've bought a new door bell, which works as a DECT-Phone. By pressing the ring button all by phones are ringing. Unfortunately they are ringing until someone picks up or the ring time is over (30 Seconds). 
+I've bought a new door bell, which works as a DECT-Phone. By pressing the ring button all phones are ringing. Unfortunately they are ringing until someone picks up or the ring time is over (30 Seconds). 
 Often it is faster to walk to the door and open it, than to search a phone.
 Now the door is open, however the ringing does not stop.
 SOLUTION: 

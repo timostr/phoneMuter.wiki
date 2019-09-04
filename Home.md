@@ -22,8 +22,8 @@ SOLUTION:
 ## Installation Instructions
 ### Install Plugin to HomeMatic
 1. Download von https://github.com/timostr/phoneMuter/releases/tag/latest 
-1. Backup der Einstellungen: WebUi Aufrufen => Einstellungen => Sicherheit => Backup-Erstellen
-1. Installieren: WebUi Aufrufen => Einstellungen => System Zusatzsoftware => Durchsuchen (unter a) geladene Datei auswählen und installieren
+1. Backup der Einstellungen: WebUi von HomeMatic aufrufen => Einstellungen => Sicherheit => Backup-Erstellen
+1. Installieren: WebUi von HomeMatic aufrufen => Einstellungen => System Zusatzsoftware => Durchsuchen (unter 1.) geladene Datei auswählen und installieren
 
 ### Softphone unter der Fritzbox installieren
 1. Oberfläche der Fritzbox im Browser aufrufen, z.B. über “fritz.box”

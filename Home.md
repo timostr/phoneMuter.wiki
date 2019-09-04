@@ -9,12 +9,30 @@ SOLUTION:
 1. Ringing stops (Problem solved!)
 
 ## Hardware Requirements
-* Raspberry PI (I've used a Raspberry Pi 3B)
-* AVM Fritz!Box with support of SIP-Phones (I'm using 7590)
-* Door Sensor (HomeMatic IP)
+* Raspberry PI (I've used a https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+* AVM Fritz!Box with support of SIP-Phones (I'm using https://avm.de/produkte/fritzbox/fritzbox-7590/)
+* Door Sensor (Homematic IP Fenster- und Türkontakt HMIP-SWDO)
 * Door Bell (I'm using a Doorline Slim Dect https://www.doorline-tuersprechanlagen.de/doorline-slim-dect/)
 
 ## Software Requirements
 * RaspberryMatic (https://github.com/jens-maus/RaspberryMatic)
 * phoneMuter (download from this page)
 * Raspbian (https://www.raspberrypi.org/downloads/raspbian/) // Only required, if you want to compile https://github.com/crigler/dtach and https://www.pjsip.org/ on your own.
+
+## Installation Instructions
+### Install Plugin to HomeMatic
+1. Download von https://github.com/timostr/phoneMuter/releases/tag/latest 
+1. Backup der Einstellungen: WebUi Aufrufen => Einstellungen => Sicherheit => Backup-Erstellen
+1. Installieren: WebUi Aufrufen => Einstellungen => System Zusatzsoftware => Durchsuchen (unter a) geladene Datei auswählen und installieren
+
+###Softphone unter der Fritzbox installieren
+1. Oberfläche der Fritzbox im Browser aufrufen, z.B. über “fritz.box”
+1. Software Telefon installieren:
+1. Telefonie => Telefoniegeräte => Neues Gerät einrichten => Telefon (mit und ohne Anrufbeantworter => Weiter => LAN/WLAN (IP-Telefon) => NAME: HomematicFon => Weiter => Benutzername: Homematic => Kennwort: “DEINPASSWORT” (die 3 Werte gut merken/speichern) => Weiter => beliebige Nummer wählen => weiter => [X] nur Anrufe für folgende Rufnummern annehmen: (alles abwählen) => weiter => weiter
+Konfigurieren des Softphones auf dem Raspi
+WebUi Aufrufen => Einstellungen => System Zusatzsoftware => 
+Phone-Muter => [Einstellungen ]
+
+folgende Werte eintragen:
+
+=> Save configuration

@@ -1,5 +1,5 @@
 Everything starts with an idea!
-I've bought a new door bell, which works as a DECT-Phone. By pressing the ring button all phones are ringing. Unfortunately they are ringing until someone picks up or the ring time is over (30 Seconds). 
+I've bought a new door bell, which works as a DECT-Phone. By pressing the ring button all phones are ringing. Unfortunately they are ringing until someone picks up the call or the ring time is over (30 Seconds). 
 Often it is faster to walk to the door and open it, than to search a phone.
 Now the door is open, however the ringing does not stop.
 SOLUTION: 
@@ -17,3 +17,4 @@ SOLUTION:
 ## Software Requirements
 * RaspberryMatic (https://github.com/jens-maus/RaspberryMatic)
 * phoneMuter (download from this page)
+* Raspbian (https://www.raspberrypi.org/downloads/raspbian/) // Only required, if you want to compile https://github.com/crigler/dtach and https://www.pjsip.org/ on your own.

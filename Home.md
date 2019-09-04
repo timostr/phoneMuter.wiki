@@ -25,14 +25,17 @@ SOLUTION:
 1. Backup der Einstellungen: WebUi Aufrufen => Einstellungen => Sicherheit => Backup-Erstellen
 1. Installieren: WebUi Aufrufen => Einstellungen => System Zusatzsoftware => Durchsuchen (unter a) geladene Datei auswählen und installieren
 
-###Softphone unter der Fritzbox installieren
+### Softphone unter der Fritzbox installieren
 1. Oberfläche der Fritzbox im Browser aufrufen, z.B. über “fritz.box”
 1. Software Telefon installieren:
 1. Telefonie => Telefoniegeräte => Neues Gerät einrichten => Telefon (mit und ohne Anrufbeantworter => Weiter => LAN/WLAN (IP-Telefon) => NAME: HomematicFon => Weiter => Benutzername: Homematic => Kennwort: “DEINPASSWORT” (die 3 Werte gut merken/speichern) => Weiter => beliebige Nummer wählen => weiter => [X] nur Anrufe für folgende Rufnummern annehmen: (alles abwählen) => weiter => weiter
 Konfigurieren des Softphones auf dem Raspi
 WebUi Aufrufen => Einstellungen => System Zusatzsoftware => 
 Phone-Muter => [Einstellungen ]
-
-folgende Werte eintragen:
-
+Folgende Werte eintragen:
+**SIP id:** sip:Homematic@fritz.box
+**Registrar:** sip:fritz.box
+**Realm:** fritz.box
+**Username:** Homematic
+**Password:** DEINPASSWORT
 => Save configuration

@@ -48,7 +48,7 @@ Folgende Werte eintragen:
 1. `tar -xjf pjproject-2.9.tar.bz2`
 1. `cd pjproject-2.9/`
 1. `./configure --disable-video --disable-v4l2 --disable-ffmpeg --disable-sdl --disable-openh264 --disable-ssl --disable-sound`
-> Note: Disabling of a lot of interesting stuff was needed, because homematic at the raspberry has only a very limited set of installed libraries
+> Note: I had to disable a lot of interesting stuff, because homematic at the raspberry has only a very limited set of installed libraries
 1. `make dep`
 1. `make`
 1. `strip pjsua-blablabla`

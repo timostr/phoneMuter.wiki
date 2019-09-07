@@ -39,3 +39,13 @@ Folgende Werte eintragen:
 **Username:** Homematic
 **Password:** DEINPASSWORT
 => Save configuration
+
+## For people interested to compile on their own
+### Compile pjsua (SIP-Phone)
+1. Download https://www.pjsip.org/release/2.9/pjproject-2.9.tar.bz2 
+1. `tar -xjf pjproject-2.9.tar.bz2`
+1. `cd pjproject-2.9/`
+1. `./configure --disable-video --disable-v4l2 --disable-ffmpeg --disable-sdl --disable-openh264 --disable-ssl --disable-sound`
+1. `make dep`
+1. `make`
+1. `strip pjsua-blablabla`

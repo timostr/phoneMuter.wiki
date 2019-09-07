@@ -57,6 +57,7 @@ Folgende Werte eintragen:
 1. `make`
 
 ### Credits
+I have not done much in comparison with the people/teams/companies below!
 * https://www.pjsip.org/release/2.9/pjproject-2.9.tar.bz2 // SIP-Phone
 * https://github.com/crigler/dtach // Terminal Multiplexer
 * https://www.elv.de/Homematic-Zentrale-individuell-%E2%80%93-die-eigene-Zusatz-Software-f%C3%BCr-Homematic%C2%AE-Anwendungen/x.aspx/cid_726/detail_32281 // Basic information about Addon Development 

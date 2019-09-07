@@ -46,7 +46,7 @@ Folgende Werte eintragen:
 1. `tar -xjf pjproject-2.9.tar.bz2`
 1. `cd pjproject-2.9/`
 1. `./configure --disable-video --disable-v4l2 --disable-ffmpeg --disable-sdl --disable-openh264 --disable-ssl --disable-sound`
-> Note: Disabling of a lot of interesting stuff was needed, because homematic at the raspberry as only a very limited set of installed libraries
+> Note: Disabling of a lot of interesting stuff was needed, because homematic at the raspberry has only a very limited set of installed libraries
 1. `make dep`
 1. `make`
 1. `strip pjsua-blablabla`
@@ -55,3 +55,10 @@ Folgende Werte eintragen:
 1. `git clone https://github.com/crigler/dtach`
 1. `./configure`
 1. `make`
+
+### Credits
+* https://www.pjsip.org/release/2.9/pjproject-2.9.tar.bz2 // SIP-Phone
+* https://github.com/crigler/dtach // Terminal Multiplexer
+* https://www.elv.de/Homematic-Zentrale-individuell-%E2%80%93-die-eigene-Zusatz-Software-f%C3%BCr-Homematic%C2%AE-Anwendungen/x.aspx/cid_726/detail_32281 // Basic information about Addon Development 
+* https://github.com/jens-maus/XML-API/releases // Good Example for an installer
+* https://github.com/jens-maus/hm_email/releases // Good example for an installer
